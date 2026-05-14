@@ -1,0 +1,13 @@
+name: personal_task_manager
+description: A personal task manager app for a Level 400 Software Engineering assignment.
+publish_to: 'none'
+version: 1.0.0+1
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
